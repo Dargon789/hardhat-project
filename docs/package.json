@@ -17,7 +17,7 @@
   "dependencies": {
     "@callstack/react-theme-provider": "^3.0.7",
     "@docsearch/react": "3",
-    "glob": "^14.0.6",
+    "glob": "^14.0.7",
     "gray-matter": "^4.0.3",
     "hastscript": "^7.0.2",
     "linaria": "^2.3.1",
@@ -63,7 +63,7 @@
     "eslint-plugin-prettier": "^4.0.0",
     "eslint-plugin-react-hooks": "^4.3.0",
     "eslint-plugin-storybook": "^0.5.7",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.2",
     "next-compose-plugins": "^2.2.1",
     "next-remote-watch": "^1.0.0",
     "next-sitemap": "^2.5.20",
